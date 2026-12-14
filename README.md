@@ -6,7 +6,7 @@ Note that currently in main is a single-user solution for my personal use only t
 
 Please check out the project repositories here:
 * **Overview** [Windsurf-Tracker Overview](https://github.com/samuelms123/windsurf-tracker)
-* **Backend API:** [Windsurf-Tracker Backend](https://github.com/samuelms123/windsurf-tracker-backend)
+* **Frontend:** [Windsurf-Tracker Frontend](https://github.com/samuelms123/windsurf-tracker-frontend)
 
 ### Backend Stack
 * **[FastAPI](https://fastapi.tiangolo.com/)** Deployed locally inside an isolated Proxmox LXC.
