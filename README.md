@@ -17,5 +17,5 @@ Please check out the project repositories here:
 * **[Pytest](https://docs.pytest.org/)**
 
 ### Security & Authentication
-* **Single-User Architecture** – Relies on an isolated **WireGuard VPN** server (deployed via PiVPN on a Proxmox LXC) as the primary cryptographic gateway.
+* **Single-User Architecture** – Relies on an isolated **WireGuard VPN** server (via OPNsense) as the primary cryptographic gateway.
 * **Multi-User Architecture** *(Archived in `multi-user` branch)* – Implements full OAuth 2.0 (Strava) integration, standard JWT authentication, Argon2 password hashing, and Fernet symmetric encryption for long-lived refresh tokens.
